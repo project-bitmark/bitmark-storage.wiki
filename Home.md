@@ -11,3 +11,9 @@ Added waffle badge
 ### Sockets
 
 Use fixed socket workflow
+
+### node webid
+
+fix mime type 
+
+https://github.com/linkeddata/node-webid/issues/15
